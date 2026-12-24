@@ -115,7 +115,7 @@
   /* Sample dashboard: load its script only when the section comes into view */
   const app = $('[data-app]');
   if (app) {
-    const loadDash = () => { const s = document.createElement('script'); s.src = 'assets/js/dashboard.js?v=19'; s.async = true; document.head.appendChild(s); };
+    const loadDash = () => { const s = document.createElement('script'); s.src = 'assets/js/dashboard.js?v=31'; s.async = true; document.head.appendChild(s); };
     onView(app, loadDash, { rootMargin: '400px 0px', threshold: 0 });
 
     /* Phones: when scrolling DOWN into the dashboard, glide so the whole demo is on screen
@@ -155,7 +155,7 @@
       ['amber', 'Deadline: 30 Sep', '30 Sep in the calendar'],
       ['red', 'Strike-off warning', 'All up to date']
     ];
-    const HAND = '<svg viewBox="0 0 24 24" fill="#fff" stroke="#07106B" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M18 11V9a2 2 0 0 0-4 0v1M14 10V8a2 2 0 0 0-4 0v2M10 9.5V4a2 2 0 0 0-4 0v10l-1.8-1.8a2 2 0 0 0-2.8 2.8l3.6 3.6C6.5 20.1 8.2 21 11 21h2a8 8 0 0 0 8-8v-2a2 2 0 0 0-4 0"/></svg>';
+    const HAND = '<svg viewBox="0 0 24 24" fill="#fff" stroke="#35058F" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M18 11V9a2 2 0 0 0-4 0v1M14 10V8a2 2 0 0 0-4 0v2M10 9.5V4a2 2 0 0 0-4 0v10l-1.8-1.8a2 2 0 0 0-2.8 2.8l3.6 3.6C6.5 20.1 8.2 21 11 21h2a8 8 0 0 0 8-8v-2a2 2 0 0 0-4 0"/></svg>';
     let seed = 7; const srand = (a, b) => { seed = (seed * 9301 + 49297) % 233280; return a + (seed / 233280) * (b - a); };
     let pills = [], hand, played = false, timers = [];
     const place = (el, x, y, r = 0, s = 1) => { el.style.transform = `translate(${x}px,${y}px) rotate(${r}deg) scale(${s})`; };
